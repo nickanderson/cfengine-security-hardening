@@ -37,14 +37,14 @@
     "supported-debian": {
       "id": "supported-debian",
       "name": "Supported Debian",
-      "description": "Debian hosts are running Debian 10, or 11",
+      "description": "Debian hosts are running Debian 12 or 13",
       "type": "inventory",
       "condition_for": "passing",
       "rules": [
         {
           "attribute": "OS",
           "operator": "regex_matches",
-          "value": "Debian (11|12)"
+          "value": "Debian (12|13)"
         }
       ],
       "category": "Operating System",
@@ -54,14 +54,14 @@
     "supported-rhel": {
       "id": "supported-rhel",
       "name": "Supported RHEL",
-      "description": "Red Hat hosts are running RHEL 8 or 9",
+      "description": "Red Hat hosts are running RHEL 8, 9 or 10",
       "type": "inventory",
       "condition_for": "passing",
       "rules": [
         {
           "attribute": "OS",
           "operator": "regex_matches",
-          "value": "RHEL (8|9)"
+          "value": "RHEL (8|9|10)"
         }
       ],
       "category": "Operating System",
@@ -71,14 +71,14 @@
     "supported-ubuntu": {
       "id": "supported-ubuntu",
       "name": "Supported Ubuntu",
-      "description": "Ubuntu hosts are running Ubuntu 20, 22 or 24",
+      "description": "Ubuntu hosts are running Ubuntu 22, 24 or 26",
       "type": "inventory",
       "condition_for": "passing",
       "rules": [
         {
           "attribute": "OS",
           "operator": "regex_matches",
-          "value": "Ubuntu (20|22|24)"
+          "value": "Ubuntu (22|24|26)"
         }
       ],
       "category": "Operating System",
@@ -88,14 +88,14 @@
     "supported-suse": {
       "id": "supported-suse",
       "name": "Supported SUSE",
-      "description": "SUSE hosts are running version 15.",
+      "description": "SUSE hosts are running SUSE 15",
       "type": "inventory",
       "condition_for": "passing",
       "rules": [
         {
           "attribute": "OS",
           "operator": "regex_matches",
-          "value": "SUSE 1(2|5)"
+          "value": "SUSE 15"
         }
       ],
       "category": "Operating System",
@@ -105,14 +105,14 @@
     "supported-centos": {
       "id": "supported-centos",
       "name": "Supported CentOS",
-      "description": "CentOS hosts are running Stream 8",
+      "description": "CentOS hosts are running CentOS Stream 9 or 10",
       "type": "inventory",
       "condition_for": "passing",
       "rules": [
         {
           "attribute": "OS",
           "operator": "regex_matches",
-          "value": "CentOS (8|9)"
+          "value": "CentOS (9|10)"
         }
       ],
       "category": "Operating System",
@@ -122,14 +122,14 @@
     "supported-windows": {
       "id": "supported-windows",
       "name": "Supported Windows",
-      "description": "Windows hosts are running Windows 10, 11, Server 2019, or Server 2022",
+      "description": "Windows hosts are running Windows 10 LTSC, 11, Server 2019, 2022 or 2025",
       "type": "inventory",
       "condition_for": "passing",
       "rules": [
         {
           "attribute": "OS",
           "operator": "regex_matches",
-          "value": "Windows (10|11|2022)"
+          "value": "Windows (10|11|2019|2022|2025)"
         }
       ],
       "category": "Operating System",
